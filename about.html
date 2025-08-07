@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Me</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Georgia', serif;
+      background-image: url('greek.jpg');
+      background-size: cover;
+      background-position: center;
+      min-height: 100vh;
+      color: white;
+      padding: 40px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    nav {
+      width: 100%;
+      text-align: right;
+      padding: 20px 40px;
+    }
+
+    nav a {
+      margin-left: 15px;
+      text-decoration: none;
+      font-size: 18px;
+      padding: 8px 15px;
+      border: 2px solid #FFD700;
+      color: #fff;
+      transition: all 0.3s ease;
+    }
+
+    nav a:hover {
+      background-color: #FFD700;
+      color: #1a1a1a;
+    }
+
+    h1 {
+      font-size: 42px;
+      margin-top: 20px;
+      margin-bottom: 15px;
+      border: 3px solid white;
+      padding: 10px 20px;
+      text-shadow: 2px 2px 5px #000;
+    }
+
+    .container {
+      max-width: 1000px;
+      background-color: rgba(0, 0, 0, 0.7);
+      border: 2px solid #FFD700;
+      padding: 30px;
+      margin-top: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+      justify-content: center;
+    }
+
+    .description {
+      flex: 1 1 350px;
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    .photo-gallery {
+      flex: 1 1 350px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      justify-content: center;
+    }
+
+    .photo-gallery img {
+      width: 160px;
+      height: 160px;
+      object-fit: cover;
+      border: 2px solid #FFD700;
+      border-radius: 8px;
+    }
+
+    footer {
+      margin-top: 40px;
+      font-size: 14px;
+      color: #ddd;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="blog.html">Blog</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <h1>About Me</h1>
+
+  <div class="container">
+    <div class="description">
+      <p>
+        Matikas sa mata nila kaya mo napusuan.<br><br>
+        YO, Iam  Ben Roes i like going to the gym, im building myself to be the best version of me      </p>
+    </div>
+
+    <div class="photo-gallery">
+      <!-- Replace these image filenames with your actual photo files -->
+      <img src="photo1.jpg" alt="My Photo 1">
+          </div>
+  </div>
+
+  <footer>
+     </footer>
+
+</body>
+</html>

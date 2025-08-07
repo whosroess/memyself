@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Blog</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Georgia', serif;
+      background-image: url('greek.jpg');
+      background-size: cover;
+      background-position: center;
+      min-height: 100vh;
+      color: white;
+      padding: 40px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    nav {
+      width: 100%;
+      text-align: right;
+      padding: 20px 40px;
+    }
+
+    nav a {
+      margin-left: 15px;
+      text-decoration: none;
+      font-size: 18px;
+      padding: 8px 15px;
+      border: 2px solid #FFD700;
+      color: #fff;
+      transition: all 0.3s ease;
+    }
+
+    nav a:hover {
+      background-color: #FFD700;
+      color: #1a1a1a;
+    }
+
+    h1 {
+      font-size: 42px;
+      margin-top: 20px;
+      margin-bottom: 25px;
+      border: 3px solid white;
+      padding: 10px 20px;
+      text-shadow: 2px 2px 5px #000;
+    }
+
+    .blog-container {
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+      width: 100%;
+      max-width: 1000px;
+    }
+
+    .blog-entry {
+      background-color: rgba(0, 0, 0, 0.7);
+      border: 2px solid #FFD700;
+      padding: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .blog-entry img {
+      width: 280px;
+      height: 180px;
+      object-fit: cover;
+      border: 2px solid #FFD700;
+      border-radius: 8px;
+    }
+
+    .blog-description {
+      flex: 1 1 300px;
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    footer {
+      margin-top: 40px;
+      font-size: 14px;
+      color: #ddd;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <h1>BASKETBALL</h1>
+
+  <div class="blog-container">
+
+    <!-- Blog Entry 1 -->
+    <div class="blog-entry">
+      <img src="photo2.jpg" alt="Hobby 1">
+      <div class="blog-description">
+        <h3>BASKETBALL</h3>
+        <p>
+         This is one of the best basketball team, Champion e three times        </p>
+      </div>
+    </div>
+
+    <!--TROPA-->
+    <div class="blog-entry">
+      <img src="photo3.jpg" alt="Hobby 2">
+      <div class="blog-description">
+        <h3>SUREGY GANG</h3>
+        <p>
+       My other fam, solid tropapips        </p>
+      </div>
+    </div>
+
+    <!-- FAMILY-->
+    <div class="blog-entry">
+      <img src="photo4.jpg" alt="Hobby 3">
+      <div class="blog-description">
+        <h3>FAMILY</h3>
+        <p>
+         My fam, not perfect but i love it        </p>
+      </div>
+    </div>
+
+  </div>
+
+  <footer>
+    &copy; 2025 Your Name. All Rights Reserved.
+  </footer>
+
+</body>
+</html>
